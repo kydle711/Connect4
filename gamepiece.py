@@ -21,7 +21,12 @@ class GamePiece:
 
     def set_token_color(self):
         """Make a unique half token string for each player based on color by adding appropriate color code."""
-        color_dict = {"red": "31m", "green": "32m", "yellow": "33m", "white": "37m"}
+        color_dict = {
+            "red": "31m",
+            "green": "32m",
+            "yellow": "33m",
+            "white": "37m",
+        }
         self.player_token = self.player_token.replace(
             "$", "\033[" + color_dict[self.color] + "#" + "\033[34m"
         )
